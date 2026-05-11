@@ -1,0 +1,21 @@
+{
+  "name": "jumperr",
+  "version": "1.1.0",
+  "type": "module",
+  "bin": {
+    "jumperr": "./bin/jumperr.js"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["ide", "cli", "agentic", "cursor", "vscode", "antigravity", "productivity"],
+  "author": "Yatin (Gemini CLI)",
+  "license": "MIT",
+  "description": "The ultimate context-aware IDE jumper for standard and agentic tools.",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "execa": "^9.6.1"
+  }
+}
